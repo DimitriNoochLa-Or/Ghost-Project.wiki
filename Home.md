@@ -1,1 +1,1 @@
-Welcome to the Ghost-Project wiki!
+![](https://github.com/DimitriNoochLa-Or/Ghost-Project/blob/41db12594941135b31b0a561fbcad8a3f5d18b46/eye.PNG)Welcome to the Ghost-Project wiki!
