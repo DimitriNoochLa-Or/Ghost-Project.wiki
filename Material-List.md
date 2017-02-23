@@ -10,3 +10,4 @@
 *  Qty- Paint 
 *  Qty:2 RGB/LED lights: https://www.adafruit.com/products/1643
 *  Qty:1 Flux paste: https://www.amazon.com/Rosin-Paste-Flux-135-Jar/dp/B008ZIV85A
+* Qty: 1 Sd card reader https://www.amazon.com/s/?ie=UTF8&keywords=arduino+micro+sd+card+reader&tag=googhydr-20&index=aps&hvadid=177274257739&hvpos=1t1&hvnetw=g&hvrand=3932974224986370174&hvpone=&hvptwo=&hvqmt=b&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9057137&hvtargid=kwd-49804609251&ref=pd_sl_e6u660ilo_b
