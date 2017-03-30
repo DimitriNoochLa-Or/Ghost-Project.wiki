@@ -7,8 +7,6 @@ The materials that we used for the eyeball, were:
 
 Here are some pictures of our work:
 
-![](https://goo.gl/photos/5n4WoPWF2HTRBoNh9)
-
-![](https://goo.gl/photos/fXy6NDRz2j3Jc3Xz8)
-
-![](https://goo.gl/photos/7TNiuUTAKyVK6Hgg7)
+![](Ghost-Project/Pictures/20170226_145755_HDR.jpg)
+![](Ghost-Project/Pictures/20170226_145823_HDR.jpg)
+![](Ghost-Project/Pictures/20170226_145825_HDR.jpg)
